@@ -1,4 +1,5 @@
 .idea
+.openidea
 
 # Logs
 logs
@@ -112,4 +113,5 @@ typings/
 
 package-lock.json
 pnpm-lock.yaml
+bun.lock
 
