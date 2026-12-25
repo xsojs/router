@@ -25,11 +25,11 @@
     ],
     "dependencies": {
         "@xso/router": "file:",
-        "@xso/com": "^0.2.0",
+        "@xso/com": "^0.2.1",
         "@xso/utils": "^0.1.0"
     },
     "devDependencies": {
-        "vite": "^7.0.6"
+        "vite": "^8.4.6"
     },
     "files": [
         "dist",
